@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Corporate Blogging Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Corporate Blogging Platform</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+</header>
+
+<main class="container">
+    <section class="editor">
+        <h2>Create Blog</h2>
+        <input type="text" id="title" placeholder="Blog Title">
+        <textarea id="content" placeholder="Write your blog here..."></textarea>
+        <button onclick="publishBlog()">Publish</button>
+    </section>
+
+    <section class="blogs">
+        <h2>Published Blogs</h2>
+        <div id="blogList"></div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
